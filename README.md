@@ -30,7 +30,7 @@ An Arduino-based light monitoring system that uses an LDR to detect changes in l
 
     ## Mathematical Calculation
 
-    The LDR produced practical readings from approximately 140 (low light) to 985 (high brightness).These values were mapped to a servo angle range of 160 degree to 0 degree. So the points forming a straight line were (985,0)-low light point and (140,160)-high brightness point.
+    The LDR produced practical readings from approximately 140 (low light) to 985 (high brightness).These values were mapped to a servo angle range of 160 degree to 0 degree. So the points forming a straight line were (985,0)-high brightness point and (140,160)-low light/darkness point.
     The Slope of the Linear relationship is:
     m = y2-y1/x2-x1 = Angle2-Angle1/LightVal2-LightVal1 = 160-0/140-985 = -32/169.
     Using the point slope equation: y-y1 = m(x-x1) = Angle-Angle1 = m(lightVal-lightVal1)
